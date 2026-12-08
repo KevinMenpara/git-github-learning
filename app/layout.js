@@ -1,17 +1,21 @@
-import { Inter } from 'next/font/google'
-import './globals.css'
+import { Inter } from 'next/font/google';
+import Shell from './components/Shell';
+import './globals.css';
 
-const inter = Inter({ subsets: ['latin'] })
+const inter = Inter({ subsets: ['latin'] });
 
 export const metadata = {
-  title: 'Next.js Git & GitHub Learning Hub',
-  description: 'An end-to-end guide to mastering Git and GitHub with Next.js',
-}
+  title: { default: 'Git & GitHub Path', template: '%s | Git & GitHub Path' },
+  description:
+    'A free, step-by-step guide to Git and GitHub: 48 topics in 16 phases, from your first commit to rebasing, bisect, Actions and Git internals.',
+};
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className={inter.className}>{children}</body>
+      <body className={inter.className}>
+        <Shell>{children}</Shell>
+      </body>
     </html>
-  )
+  );
 }

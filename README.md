@@ -1,36 +1,28 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Git & GitHub Path
 
-## Getting Started
+A free, step-by-step guide to Git and GitHub: **48 topics in 16 phases**, from your first commit to rebasing, bisect, GitHub Actions and Git internals. Each topic has its own page, with commands you can copy and links to the previous and next topic.
 
-First, run the development server:
+**Read it:** https://kevinmenpara.github.io/git-github-learning/
+
+## What's inside
+
+| Phases | Topics |
+| --- | --- |
+| 1–3 | Foundations, setup and SSH keys, the local workflow, staging, commits, history and diffs |
+| 4–6 | Branching and merge strategies, conflicts, rebasing, stashing, tags, cherry-picking, bisect, reflog, undoing and recovery |
+| 7–9 | Remotes, collaboration workflows, the GitHub flow, pull requests, code review, Actions, Pages, CLI, protected branches, environments, packages, Codespaces, Copilot |
+| 10–16 | Submodules and worktrees, hooks, Git internals, performance and LFS, security, troubleshooting, hands-on exercises |
+
+## Development
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm ci
+npm run dev      # http://localhost:3000
+npm run build    # static site in ./out
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Built with Next.js (static export), React and Tailwind CSS. Topics are listed in `app/lib/topics.js` (order and URL slugs) and their content lives in `app/components/content/`. To add a topic, create its component, register it in `app/lib/content.js`, and add it to a phase in `app/lib/topics.js`.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Deployment
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+`.github/workflows/deploy.yml` builds the site on every push to `main` and publishes it to GitHub Pages. In the repository settings, set **Pages → Source** to **GitHub Actions**.
