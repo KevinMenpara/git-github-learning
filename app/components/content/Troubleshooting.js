@@ -89,8 +89,8 @@ export default function Troubleshooting() {
                 <li>• <code>git reflog</code> - Show all reference changes</li>
                 <li>• <code>git reflog show HEAD</code> - Show HEAD history</li>
                 <li>• <code>git reflog show branch-name</code> - Show branch history</li>
-                <li>• <code>git reset --hard HEAD@{n}</code> - Reset to specific reflog entry</li>
-                <li>• <code>git checkout -b recovery-branch HEAD@{n}</code> - Create recovery branch</li>
+                <li>• <code>{'git reset --hard HEAD@{n}'}</code> - Reset to specific reflog entry</li>
+                <li>• <code>{'git checkout -b recovery-branch HEAD@{n}'}</code> - Create recovery branch</li>
                 <li>• <code>git reflog expire --expire=now --all</code> - Clean old reflog entries</li>
               </ul>
             </div>

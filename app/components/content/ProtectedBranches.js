@@ -154,7 +154,7 @@ export default function ProtectedBranches() {
               <h3 className="text-xl font-semibold text-cyan-800 mb-3">Branch Protection via API</h3>
               <ul className="text-cyan-700 space-y-2">
                 <li>• Use GitHub API to manage protection rules</li>
-                <li>• <code>PUT /repos/{owner}/{repo}/branches/{branch}/protection</code></li>
+                <li>• <code>{'PUT /repos/{owner}/{repo}/branches/{branch}/protection'}</code></li>
                 <li>• Configure protection rules programmatically</li>
                 <li>• Automate protection setup for new repositories</li>
                 <li>• Bulk update protection rules across repositories</li>
