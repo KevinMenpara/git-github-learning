@@ -107,10 +107,10 @@ export default function Configuration() {
                     <p className="text-sm font-semibold text-gray-800">Set main as default:</p>
                     <code className="text-xs bg-gray-100 p-2 rounded block">git config --global init.defaultBranch main</code>
                   </div>
-                  <div>
-                    <p className="text-sm font-semibold text-gray-800">Set master as default:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git config --global init.defaultBranch master</code>
-                  </div>
+                  <p className="text-sm text-gray-700">
+                    <code>main</code> is the default on GitHub, GitLab and Bitbucket. Use another name only if your team&apos;s
+                    existing repositories follow a different convention.
+                  </p>
                 </div>
               </div>
             </div>
