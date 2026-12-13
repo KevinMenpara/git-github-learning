@@ -134,10 +134,10 @@ export default function BranchingChart() {
                 <Line data={chartData} options={options} />
             </div>
             <div className="flex justify-center flex-wrap gap-2 mt-4">
-                <button className="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600" onClick={() => addCommit('main')}>Commit to main</button>
-                <button className="bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600 disabled:opacity-50" onClick={createBranch} disabled={hasFeatureBranch}>Create 'feature'</button>
-                <button className="bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600 disabled:opacity-50" onClick={() => addCommit('feature')} disabled={!hasFeatureBranch || isMerged}>Commit to feature</button>
-                <button className="bg-purple-500 text-white px-4 py-2 rounded hover:bg-purple-600 disabled:opacity-50" onClick={mergeBranch} disabled={!hasFeatureBranch || isMerged}>Merge 'feature'</button>
+                <button className="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700" onClick={() => addCommit('main')}>Commit to main</button>
+                <button className="bg-green-700 text-white px-4 py-2 rounded hover:bg-green-800 disabled:opacity-50" onClick={createBranch} disabled={hasFeatureBranch}>Create 'feature'</button>
+                <button className="bg-green-700 text-white px-4 py-2 rounded hover:bg-green-800 disabled:opacity-50" onClick={() => addCommit('feature')} disabled={!hasFeatureBranch || isMerged}>Commit to feature</button>
+                <button className="bg-purple-600 text-white px-4 py-2 rounded hover:bg-purple-700 disabled:opacity-50" onClick={mergeBranch} disabled={!hasFeatureBranch || isMerged}>Merge 'feature'</button>
                 <button className="bg-gray-500 text-white px-4 py-2 rounded hover:bg-gray-600" onClick={resetChart}>Reset</button>
             </div>
         </>
