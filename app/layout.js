@@ -9,7 +9,7 @@ export const metadata = {
   metadataBase: new URL(siteUrl + '/'),
   title: { default: siteName, template: `%s | ${siteName}` },
   description: siteDescription,
-  authors: [{ name: 'Kevin Menpara', url: 'https://kevinmenpara.github.io/portfolio/' }],
+  authors: [{ name: 'Kevin Menpara', url: 'https://kevinmenpara.com/' }],
   openGraph: {
     title: siteName,
     description: siteDescription,
