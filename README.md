@@ -2,7 +2,7 @@
 
 A free, step-by-step guide to Git and GitHub: **48 topics in 16 phases**, plus a searchable command cheat sheet, from your first commit to rebasing, bisect, GitHub Actions and Git internals. Each topic has its own page, with commands you can copy and links to the previous and next topic.
 
-**Read it:** https://kevinmenpara.github.io/git-github-learning/
+**Read it:** https://git-github-guide.kevinmenpara.com/
 
 ## What's inside
 

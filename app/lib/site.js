@@ -1,5 +1,5 @@
 /** Public address of the site; the deploy workflow sets NEXT_PUBLIC_SITE_URL. */
-export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://kevinmenpara.github.io/git-github-learning').replace(/\/$/, '');
+export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://git-github-guide.kevinmenpara.com').replace(/\/$/, '');
 
 export const siteName = 'Git & GitHub Path';
 export const siteDescription =
