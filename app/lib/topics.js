@@ -1,4 +1,4 @@
-import { AlertTriangle, Book, Bot, Code, Database, Eye, GitBranch, GitCommit, GitCompare, GitFork, GitGraph, GitMerge, GitPullRequest, Globe, Heart, History, Layers, LifeBuoy, Lock, MessageCircle, Monitor, Package, RefreshCw, RotateCcw, Search, Settings, ShieldQuestion, Star, Swords, Tag, Terminal, ToyBrick, UploadCloud, Users, Zap } from 'lucide-react';
+import { List, AlertTriangle, Book, Bot, Code, Database, Eye, GitBranch, GitCommit, GitCompare, GitFork, GitGraph, GitMerge, GitPullRequest, Globe, Heart, History, Layers, LifeBuoy, Lock, MessageCircle, Monitor, Package, RefreshCw, RotateCcw, Search, Settings, ShieldQuestion, Star, Swords, Tag, Terminal, ToyBrick, UploadCloud, Users, Zap } from 'lucide-react';
 
 /** The learning path: phases in order, each with its topics. `id` is the URL slug. */
 export const navItems = [
@@ -81,6 +81,9 @@ export const navItems = [
     ]},
     { phase: 'Phase 16: Hands-on Practice', items: [
         { id: 'exercises', label: 'Hands-on Exercises', icon: Swords },
+    ]},
+    { phase: 'Reference', items: [
+        { id: 'cheat-sheet', label: 'Command Cheat Sheet', icon: List },
     ]},
 ];
 

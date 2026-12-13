@@ -46,6 +46,7 @@ import GitLFS from '../components/content/GitLFS';
 import SecurityBestPractices from '../components/content/SecurityBestPractices';
 import Troubleshooting from '../components/content/Troubleshooting';
 import Exercises from '../components/content/Exercises';
+import CheatSheet from '../components/content/CheatSheet';
 
 /** Topic id → its content component. */
 export const contentComponents = {
@@ -97,4 +98,5 @@ export const contentComponents = {
   'security-best-practices': SecurityBestPractices,
   troubleshooting: Troubleshooting,
   exercises: Exercises,
+  'cheat-sheet': CheatSheet,
 };

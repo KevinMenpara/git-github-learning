@@ -1,6 +1,6 @@
 # Git & GitHub Path
 
-A free, step-by-step guide to Git and GitHub: **48 topics in 16 phases**, from your first commit to rebasing, bisect, GitHub Actions and Git internals. Each topic has its own page, with commands you can copy and links to the previous and next topic.
+A free, step-by-step guide to Git and GitHub: **48 topics in 16 phases**, plus a searchable command cheat sheet, from your first commit to rebasing, bisect, GitHub Actions and Git internals. Each topic has its own page, with commands you can copy and links to the previous and next topic.
 
 **Read it:** https://kevinmenpara.github.io/git-github-learning/
 
@@ -12,6 +12,7 @@ A free, step-by-step guide to Git and GitHub: **48 topics in 16 phases**, from y
 | 4–6 | Branching and merge strategies, conflicts, rebasing, stashing, tags, cherry-picking, bisect, reflog, undoing and recovery |
 | 7–9 | Remotes, collaboration workflows, the GitHub flow, pull requests, code review, Actions, Pages, CLI, protected branches, environments, packages, Codespaces, Copilot |
 | 10–16 | Submodules and worktrees, hooks, Git internals, performance and LFS, security, troubleshooting, hands-on exercises |
+| Reference | Searchable command cheat sheet with one-click copy |
 
 ## Development
 
