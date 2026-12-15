@@ -13,7 +13,7 @@ export default function Bisect() {
             <strong>git bisect</strong> is a powerful tool for finding the commit that introduced a bug. It uses binary search to quickly narrow down the culprit, even in large repositories.
           </p>
 
-          <div className="bg-gradient-to-r from-pink-50 to-blue-50 p-6 rounded-lg mb-8">
+          <div className="bg-linear-to-r from-pink-50 to-blue-50 p-6 rounded-lg mb-8">
             <h2 className="text-2xl font-bold text-gray-800 mb-4">How Bisect Works</h2>
             <ol className="list-decimal ml-6 text-pink-700 space-y-2">
               <li>Mark a known good commit: <code>git bisect start</code> then <code>git bisect good &lt;commit&gt;</code></li>
@@ -57,7 +57,7 @@ export default function Bisect() {
           </div>
 
           <h2 className="text-2xl font-bold text-gray-800 mb-4">Best Practices</h2>
-          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded">
+          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded-sm">
             <div className="flex">
               <CheckCircle className="w-6 h-6 text-green-600 mr-3 mt-1" />
               <div>
@@ -73,7 +73,7 @@ export default function Bisect() {
             </div>
           </div>
 
-          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded mt-6">
+          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded-sm mt-6">
             <div className="flex">
               <AlertTriangle className="w-6 h-6 text-yellow-600 mr-3 mt-1" />
               <div>

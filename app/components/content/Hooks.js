@@ -13,13 +13,13 @@ export default function Hooks() {
             Git hooks are scripts that run automatically at certain points in the Git workflow. They allow you to customize Git's behavior and enforce policies, run tests, or perform other automated tasks.
           </p>
 
-          <div className="bg-gradient-to-r from-green-50 to-blue-50 p-6 rounded-lg mb-8">
+          <div className="bg-linear-to-r from-green-50 to-blue-50 p-6 rounded-lg mb-8">
             <h2 className="text-2xl font-bold text-gray-800 mb-4">What are Git Hooks?</h2>
             <p className="text-gray-700 mb-4">
               Git hooks are executable scripts that Git runs at specific points in the workflow. They can be used to validate commits, run tests, send notifications, or perform any custom action.
             </p>
             <div className="grid md:grid-cols-2 gap-4">
-              <div className="bg-white p-4 rounded">
+              <div className="bg-white p-4 rounded-sm">
                 <FileText className="w-6 h-6 text-blue-500 mb-2" />
                 <h4 className="font-semibold text-gray-800">Hook Locations</h4>
                 <ul className="text-gray-600 text-sm space-y-1">
@@ -28,7 +28,7 @@ export default function Hooks() {
                   <li>• <code>git config core.hooksPath</code> (custom path)</li>
                 </ul>
               </div>
-              <div className="bg-white p-4 rounded">
+              <div className="bg-white p-4 rounded-sm">
                 <Code className="w-6 h-6 text-green-500 mb-2" />
                 <h4 className="font-semibold text-gray-800">Script Types</h4>
                 <ul className="text-gray-600 text-sm space-y-1">
@@ -149,7 +149,7 @@ export default function Hooks() {
             </div>
           </div>
 
-          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded">
+          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded-sm">
             <div className="flex">
               <CheckCircle className="w-6 h-6 text-green-600 mr-3 mt-1" />
               <div>
@@ -166,7 +166,7 @@ export default function Hooks() {
             </div>
           </div>
 
-          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded mt-6">
+          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded-sm mt-6">
             <div className="flex">
               <AlertTriangle className="w-6 h-6 text-yellow-600 mr-3 mt-1" />
               <div>

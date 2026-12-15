@@ -13,7 +13,7 @@ export default function Cleanup() {
             Over time, repositories can accumulate unnecessary files, branches, and objects. Git provides tools for cleaning up and optimizing your repository, including advanced and rarely used options.
           </p>
 
-          <div className="bg-gradient-to-r from-yellow-50 to-blue-50 p-6 rounded-lg mb-8">
+          <div className="bg-linear-to-r from-yellow-50 to-blue-50 p-6 rounded-lg mb-8">
             <h2 className="text-2xl font-bold text-gray-800 mb-4">Cleaning Up Branches</h2>
             <ul className="text-yellow-700 space-y-2">
               <li>• <code>git branch --merged</code> (list merged branches)</li>
@@ -24,7 +24,7 @@ export default function Cleanup() {
             </ul>
           </div>
 
-          <div className="bg-gradient-to-r from-blue-50 to-green-50 p-6 rounded-lg mb-8">
+          <div className="bg-linear-to-r from-blue-50 to-green-50 p-6 rounded-lg mb-8">
             <h2 className="text-2xl font-bold text-gray-800 mb-4">Cleaning Up Untracked Files</h2>
             <ul className="text-blue-700 space-y-2">
               <li>• <code>git clean -n</code> (dry run)</li>
@@ -35,7 +35,7 @@ export default function Cleanup() {
             </ul>
           </div>
 
-          <div className="bg-gradient-to-r from-green-50 to-purple-50 p-6 rounded-lg mb-8">
+          <div className="bg-linear-to-r from-green-50 to-purple-50 p-6 rounded-lg mb-8">
             <h2 className="text-2xl font-bold text-gray-800 mb-4">Garbage Collection & Optimization</h2>
             <ul className="text-green-700 space-y-2">
               <li>• <code>git gc</code> (run garbage collection)</li>
@@ -46,7 +46,7 @@ export default function Cleanup() {
             </ul>
           </div>
 
-          <div className="bg-gradient-to-r from-purple-50 to-pink-50 p-6 rounded-lg mb-8">
+          <div className="bg-linear-to-r from-purple-50 to-pink-50 p-6 rounded-lg mb-8">
             <h2 className="text-2xl font-bold text-gray-800 mb-4">Advanced Cleanup</h2>
             <ul className="text-purple-700 space-y-2">
               <li>• <code>git reflog expire --expire=30.days</code> (expire old reflog entries)</li>
@@ -57,7 +57,7 @@ export default function Cleanup() {
             </ul>
           </div>
 
-          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded">
+          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded-sm">
             <div className="flex">
               <CheckCircle className="w-6 h-6 text-green-600 mr-3 mt-1" />
               <div>
@@ -73,7 +73,7 @@ export default function Cleanup() {
             </div>
           </div>
 
-          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded mt-6">
+          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded-sm mt-6">
             <div className="flex">
               <AlertTriangle className="w-6 h-6 text-yellow-600 mr-3 mt-1" />
               <div>

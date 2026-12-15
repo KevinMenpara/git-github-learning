@@ -13,13 +13,13 @@ export default function GitHubFlow() {
             GitHub Flow is a lightweight, branch-based workflow that supports teams and projects that deploy regularly. It's designed to be simple, flexible, and fast, making it ideal for continuous deployment.
           </p>
 
-          <div className="bg-gradient-to-r from-green-50 to-blue-50 p-6 rounded-lg mb-8">
+          <div className="bg-linear-to-r from-green-50 to-blue-50 p-6 rounded-lg mb-8">
             <h2 className="text-2xl font-bold text-gray-800 mb-4">GitHub Flow Principles</h2>
             <p className="text-gray-700 mb-4">
               GitHub Flow is based on six simple steps that ensure code is always deployable and changes are reviewed before being merged into the main branch.
             </p>
             <div className="grid md:grid-cols-2 gap-4">
-              <div className="bg-white p-4 rounded">
+              <div className="bg-white p-4 rounded-sm">
                 <GitCommit className="w-6 h-6 text-blue-500 mb-2" />
                 <h4 className="font-semibold text-gray-800">Core Principles</h4>
                 <ul className="text-gray-600 text-sm space-y-1">
@@ -29,7 +29,7 @@ export default function GitHubFlow() {
                   <li>• Open pull requests early</li>
                 </ul>
               </div>
-              <div className="bg-white p-4 rounded">
+              <div className="bg-white p-4 rounded-sm">
                 <GitMerge className="w-6 h-6 text-green-500 mb-2" />
                 <h4 className="font-semibold text-gray-800">Workflow Steps</h4>
                 <ul className="text-gray-600 text-sm space-y-1">
@@ -141,7 +141,7 @@ export default function GitHubFlow() {
             </div>
           </div>
 
-          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded">
+          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded-sm">
             <div className="flex">
               <CheckCircle className="w-6 h-6 text-green-600 mr-3 mt-1" />
               <div>
@@ -158,7 +158,7 @@ export default function GitHubFlow() {
             </div>
           </div>
 
-          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded mt-6">
+          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded-sm mt-6">
             <div className="flex">
               <AlertTriangle className="w-6 h-6 text-yellow-600 mr-3 mt-1" />
               <div>

@@ -13,13 +13,13 @@ export default function Packages() {
             GitHub Packages is a package hosting service that allows you to host your software packages privately or publicly and use them as dependencies in your projects.
           </p>
 
-          <div className="bg-gradient-to-r from-purple-50 to-blue-50 p-6 rounded-lg mb-8">
+          <div className="bg-linear-to-r from-purple-50 to-blue-50 p-6 rounded-lg mb-8">
             <h2 className="text-2xl font-bold text-gray-800 mb-4">What are GitHub Packages?</h2>
             <p className="text-gray-700 mb-4">
               GitHub Packages is a fully integrated package management service that makes it easy to publish, consume, and manage packages alongside your source code.
             </p>
             <div className="grid md:grid-cols-2 gap-4">
-              <div className="bg-white p-4 rounded">
+              <div className="bg-white p-4 rounded-sm">
                 <Package className="w-6 h-6 text-purple-500 mb-2" />
                 <h4 className="font-semibold text-gray-800">Supported Package Types</h4>
                 <ul className="text-gray-600 text-sm space-y-1">
@@ -31,7 +31,7 @@ export default function Packages() {
                   <li>• Composer (PHP)</li>
                 </ul>
               </div>
-              <div className="bg-white p-4 rounded">
+              <div className="bg-white p-4 rounded-sm">
                 <Download className="w-6 h-6 text-blue-500 mb-2" />
                 <h4 className="font-semibold text-gray-800">Key Features</h4>
                 <ul className="text-gray-600 text-sm space-y-1">
@@ -229,7 +229,7 @@ export default function Packages() {
             </div>
           </div>
 
-          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded">
+          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded-sm">
             <div className="flex">
               <CheckCircle className="w-6 h-6 text-green-600 mr-3 mt-1" />
               <div>
@@ -246,7 +246,7 @@ export default function Packages() {
             </div>
           </div>
 
-          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded mt-6">
+          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded-sm mt-6">
             <div className="flex">
               <AlertTriangle className="w-6 h-6 text-yellow-600 mr-3 mt-1" />
               <div>

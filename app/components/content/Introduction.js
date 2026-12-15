@@ -36,7 +36,7 @@ export default function Introduction() {
             </div>
           </div>
 
-          <div className="bg-gradient-to-r from-blue-50 to-indigo-50 border-l-4 border-blue-500 p-6 rounded-lg" role="alert">
+          <div className="bg-linear-to-r from-blue-50 to-indigo-50 border-l-4 border-blue-500 p-6 rounded-lg" role="alert">
             <h3 className="font-bold text-blue-800 mb-3 text-lg">How to Use This Guide</h3>
             <p className="text-blue-700">
               Follow the sections in order for a structured learning experience. Don't just read—try the commands, engage with the interactive visualizations, and complete the exercises to build muscle memory. Navigate through the sections using the sidebar to begin your journey.

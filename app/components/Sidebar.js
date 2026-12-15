@@ -51,7 +51,7 @@ export default function Sidebar({ onNavigate }) {
           onKeyDown={onKeyDown}
           placeholder="Find a topic"
           autoComplete="off"
-          className="w-full rounded-md border border-gray-300 py-2 pl-9 pr-3 text-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-200"
+          className="w-full rounded-md border border-gray-300 py-2 pl-9 pr-3 text-sm focus:border-blue-500 focus:outline-hidden focus:ring-2 focus:ring-blue-200"
         />
       </div>
 
