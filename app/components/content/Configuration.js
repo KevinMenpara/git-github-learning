@@ -23,7 +23,7 @@ export default function Configuration() {
               <p className="text-red-700 text-sm mb-3">
                 Applies to all users on the system. Stored in <code>/etc/gitconfig</code>
               </p>
-              <div className="bg-white p-3 rounded text-xs">
+              <div className="bg-white p-3 rounded-sm text-xs">
                 <code>git config --system</code>
               </div>
             </div>
@@ -32,7 +32,7 @@ export default function Configuration() {
               <p className="text-blue-700 text-sm mb-3">
                 Applies to all repositories for the current user. Stored in <code>~/.gitconfig</code>
               </p>
-              <div className="bg-white p-3 rounded text-xs">
+              <div className="bg-white p-3 rounded-sm text-xs">
                 <code>git config --global</code>
               </div>
             </div>
@@ -41,7 +41,7 @@ export default function Configuration() {
               <p className="text-green-700 text-sm mb-3">
                 Applies only to the current repository. Stored in <code>.git/config</code>
               </p>
-              <div className="bg-white p-3 rounded text-xs">
+              <div className="bg-white p-3 rounded-sm text-xs">
                 <code>git config --local</code>
               </div>
             </div>
@@ -55,19 +55,19 @@ export default function Configuration() {
               <p className="text-yellow-700 mb-4">
                 The most important configuration is setting your user name and email. This information is used in every commit.
               </p>
-              <div className="bg-white p-4 rounded border-l-4 border-yellow-500">
+              <div className="bg-white p-4 rounded-sm border-l-4 border-yellow-500">
                 <div className="space-y-2">
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Set your name:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git config --global user.name "Your Name"</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git config --global user.name "Your Name"</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Set your email:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git config --global user.email "your.email@example.com"</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git config --global user.email "your.email@example.com"</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Verify your settings:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git config --list | grep user</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git config --list | grep user</code>
                   </div>
                 </div>
               </div>
@@ -78,19 +78,19 @@ export default function Configuration() {
               <p className="text-blue-700 mb-4">
                 Configure your preferred text editor for commit messages and interactive operations.
               </p>
-              <div className="bg-white p-4 rounded border-l-4 border-blue-500">
+              <div className="bg-white p-4 rounded-sm border-l-4 border-blue-500">
                 <div className="space-y-2">
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Set VS Code as default:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git config --global core.editor "code --wait"</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git config --global core.editor "code --wait"</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Set Vim as default:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git config --global core.editor "vim"</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git config --global core.editor "vim"</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Set Nano as default:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git config --global core.editor "nano"</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git config --global core.editor "nano"</code>
                   </div>
                 </div>
               </div>
@@ -101,11 +101,11 @@ export default function Configuration() {
               <p className="text-green-700 mb-4">
                 Set the default branch name for new repositories (Git 2.28+).
               </p>
-              <div className="bg-white p-4 rounded border-l-4 border-green-500">
+              <div className="bg-white p-4 rounded-sm border-l-4 border-green-500">
                 <div className="space-y-2">
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Set main as default:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git config --global init.defaultBranch main</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git config --global init.defaultBranch main</code>
                   </div>
                   <p className="text-sm text-gray-700">
                     <code>main</code> is the default on GitHub, GitLab and Bitbucket. Use another name only if your team&apos;s
@@ -124,27 +124,27 @@ export default function Configuration() {
               <p className="text-purple-700 mb-4">
                 Create shortcuts for commonly used Git commands to improve your workflow.
               </p>
-              <div className="bg-white p-4 rounded border-l-4 border-purple-500">
+              <div className="bg-white p-4 rounded-sm border-l-4 border-purple-500">
                 <div className="space-y-2">
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Status shortcut:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git config --global alias.st status</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git config --global alias.st status</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Checkout shortcut:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git config --global alias.co checkout</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git config --global alias.co checkout</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Branch shortcut:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git config --global alias.br branch</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git config --global alias.br branch</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Commit shortcut:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git config --global alias.ci commit</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git config --global alias.ci commit</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Complex alias example:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git config --global alias.lg "log --oneline --graph --decorate"</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git config --global alias.lg "log --oneline --graph --decorate"</code>
                   </div>
                 </div>
               </div>
@@ -155,19 +155,19 @@ export default function Configuration() {
               <p className="text-indigo-700 mb-4">
                 Configure how Git handles line endings across different operating systems.
               </p>
-              <div className="bg-white p-4 rounded border-l-4 border-indigo-500">
+              <div className="bg-white p-4 rounded-sm border-l-4 border-indigo-500">
                 <div className="space-y-2">
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Auto-convert line endings:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git config --global core.autocrlf true</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git config --global core.autocrlf true</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Disable auto-conversion:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git config --global core.autocrlf false</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git config --global core.autocrlf false</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Input mode (for Linux/Mac):</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git config --global core.autocrlf input</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git config --global core.autocrlf input</code>
                   </div>
                 </div>
               </div>
@@ -178,19 +178,19 @@ export default function Configuration() {
               <p className="text-red-700 mb-4">
                 Configure how Git stores your credentials to avoid entering passwords repeatedly.
               </p>
-              <div className="bg-white p-4 rounded border-l-4 border-red-500">
+              <div className="bg-white p-4 rounded-sm border-l-4 border-red-500">
                 <div className="space-y-2">
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Store credentials in memory:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git config --global credential.helper cache</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git config --global credential.helper cache</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Store credentials permanently:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git config --global credential.helper store</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git config --global credential.helper store</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Set cache timeout (in seconds):</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git config --global credential.helper 'cache --timeout=3600'</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git config --global credential.helper 'cache --timeout=3600'</code>
                   </div>
                 </div>
               </div>
@@ -205,15 +205,15 @@ export default function Configuration() {
               <div className="space-y-2">
                 <div>
                   <p className="text-sm font-semibold text-gray-800">List all configuration:</p>
-                  <code className="text-xs bg-white p-2 rounded block">git config --list</code>
+                  <code className="text-xs bg-white p-2 rounded-sm block">git config --list</code>
                 </div>
                 <div>
                   <p className="text-sm font-semibold text-gray-800">List specific setting:</p>
-                  <code className="text-xs bg-white p-2 rounded block">git config user.name</code>
+                  <code className="text-xs bg-white p-2 rounded-sm block">git config user.name</code>
                 </div>
                 <div>
                   <p className="text-sm font-semibold text-gray-800">Show configuration file location:</p>
-                  <code className="text-xs bg-white p-2 rounded block">git config --list --show-origin</code>
+                  <code className="text-xs bg-white p-2 rounded-sm block">git config --list --show-origin</code>
                 </div>
               </div>
             </div>
@@ -223,15 +223,15 @@ export default function Configuration() {
               <div className="space-y-2">
                 <div>
                   <p className="text-sm font-semibold text-gray-800">Edit global config file:</p>
-                  <code className="text-xs bg-white p-2 rounded block">git config --global --edit</code>
+                  <code className="text-xs bg-white p-2 rounded-sm block">git config --global --edit</code>
                 </div>
                 <div>
                   <p className="text-sm font-semibold text-gray-800">Edit local config file:</p>
-                  <code className="text-xs bg-white p-2 rounded block">git config --local --edit</code>
+                  <code className="text-xs bg-white p-2 rounded-sm block">git config --local --edit</code>
                 </div>
                 <div>
                   <p className="text-sm font-semibold text-gray-800">Remove a setting:</p>
-                  <code className="text-xs bg-white p-2 rounded block">git config --global --unset user.name</code>
+                  <code className="text-xs bg-white p-2 rounded-sm block">git config --global --unset user.name</code>
                 </div>
               </div>
             </div>
@@ -242,7 +242,7 @@ export default function Configuration() {
           <div className="space-y-6 mb-8">
             <div className="bg-blue-50 p-6 rounded-lg">
               <h3 className="text-lg font-semibold text-blue-800 mb-3">Development Environment Setup</h3>
-              <div className="bg-white p-4 rounded border-l-4 border-blue-500">
+              <div className="bg-white p-4 rounded-sm border-l-4 border-blue-500">
                 <div className="space-y-2 text-sm">
                   <p><strong>1.</strong> Set user identity</p>
                   <p><strong>2.</strong> Configure default editor</p>
@@ -256,7 +256,7 @@ export default function Configuration() {
 
             <div className="bg-green-50 p-6 rounded-lg">
               <h3 className="text-lg font-semibold text-green-800 mb-3">Team Project Setup</h3>
-              <div className="bg-white p-4 rounded border-l-4 border-green-500">
+              <div className="bg-white p-4 rounded-sm border-l-4 border-green-500">
                 <div className="space-y-2 text-sm">
                   <p><strong>1.</strong> Configure commit message template</p>
                   <p><strong>2.</strong> Set up signing keys (if required)</p>
@@ -268,7 +268,7 @@ export default function Configuration() {
             </div>
           </div>
 
-          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded">
+          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded-sm">
             <div className="flex">
               <AlertTriangle className="w-6 h-6 text-yellow-600 mr-3 mt-1" />
               <div>
@@ -284,7 +284,7 @@ export default function Configuration() {
             </div>
           </div>
 
-          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded mt-6">
+          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded-sm mt-6">
             <div className="flex">
               <CheckCircle className="w-6 h-6 text-green-600 mr-3 mt-1" />
               <div>

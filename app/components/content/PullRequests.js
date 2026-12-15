@@ -13,13 +13,13 @@ export default function PullRequests() {
             Pull Requests (PRs) are the heart of collaborative development on GitHub. They enable code review, discussion, and controlled integration of changes into the main codebase.
           </p>
 
-          <div className="bg-gradient-to-r from-purple-50 to-blue-50 p-6 rounded-lg mb-8">
+          <div className="bg-linear-to-r from-purple-50 to-blue-50 p-6 rounded-lg mb-8">
             <h2 className="text-2xl font-bold text-gray-800 mb-4">What are Pull Requests?</h2>
             <p className="text-gray-700 mb-4">
               A Pull Request is a way to propose changes to a repository. It allows you to tell others about changes you've pushed to a branch, request reviews, and discuss potential modifications before merging.
             </p>
             <div className="grid md:grid-cols-2 gap-4">
-              <div className="bg-white p-4 rounded">
+              <div className="bg-white p-4 rounded-sm">
                 <GitBranch className="w-6 h-6 text-blue-500 mb-2" />
                 <h4 className="font-semibold text-gray-800">Key Features</h4>
                 <ul className="text-gray-600 text-sm space-y-1">
@@ -29,7 +29,7 @@ export default function PullRequests() {
                   <li>• Integration with CI/CD pipelines</li>
                 </ul>
               </div>
-              <div className="bg-white p-4 rounded">
+              <div className="bg-white p-4 rounded-sm">
                 <Users className="w-6 h-6 text-green-500 mb-2" />
                 <h4 className="font-semibold text-gray-800">Collaboration</h4>
                 <ul className="text-gray-600 text-sm space-y-1">
@@ -182,7 +182,7 @@ export default function PullRequests() {
             </div>
           </div>
 
-          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded">
+          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded-sm">
             <div className="flex">
               <CheckCircle className="w-6 h-6 text-green-600 mr-3 mt-1" />
               <div>
@@ -199,7 +199,7 @@ export default function PullRequests() {
             </div>
           </div>
 
-          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded mt-6">
+          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded-sm mt-6">
             <div className="flex">
               <AlertTriangle className="w-6 h-6 text-yellow-600 mr-3 mt-1" />
               <div>

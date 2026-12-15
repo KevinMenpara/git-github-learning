@@ -14,13 +14,13 @@ export default function Exercises() {
             Practice is essential for mastering Git and GitHub. These exercises provide hands-on experience with real-world scenarios, from basic operations to advanced workflows and troubleshooting.
           </p>
 
-          <div className="bg-gradient-to-r from-purple-50 to-blue-50 p-6 rounded-lg mb-8">
+          <div className="bg-linear-to-r from-purple-50 to-blue-50 p-6 rounded-lg mb-8">
             <h2 className="text-2xl font-bold text-gray-800 mb-4">Learning Through Practice</h2>
             <p className="text-gray-700 mb-4">
               These exercises are designed to reinforce your understanding of Git and GitHub concepts through practical application. Start with basic exercises and progress to more advanced scenarios.
             </p>
             <div className="grid md:grid-cols-2 gap-4">
-              <div className="bg-white p-4 rounded">
+              <div className="bg-white p-4 rounded-sm">
                 <Target className="w-6 h-6 text-purple-500 mb-2" />
                 <h4 className="font-semibold text-gray-800">Exercise Types</h4>
                 <ul className="text-gray-600 text-sm space-y-1">
@@ -31,7 +31,7 @@ export default function Exercises() {
                   <li>• Real project simulations</li>
                 </ul>
               </div>
-              <div className="bg-white p-4 rounded">
+              <div className="bg-white p-4 rounded-sm">
                 <Play className="w-6 h-6 text-blue-500 mb-2" />
                 <h4 className="font-semibold text-gray-800">Practice Levels</h4>
                 <ul className="text-gray-600 text-sm space-y-1">
@@ -51,7 +51,7 @@ export default function Exercises() {
               <h3 className="text-xl font-semibold text-green-800 mb-3">Exercise 1: Basic Repository Setup</h3>
               <div className="text-green-700 space-y-3">
                 <p><strong>Objective:</strong> Create a new repository and make your first commits.</p>
-                <div className="bg-white p-4 rounded">
+                <div className="bg-white p-4 rounded-sm">
                   <h4 className="font-semibold mb-2">Tasks:</h4>
                   <ol className="list-decimal list-inside space-y-1 text-sm">
                     <li>Create a new directory for your project</li>
@@ -62,7 +62,7 @@ export default function Exercises() {
                     <li>Push your local repository to GitHub</li>
                   </ol>
                 </div>
-                <div className="bg-yellow-50 p-3 rounded">
+                <div className="bg-yellow-50 p-3 rounded-sm">
                   <p className="text-sm"><strong>Expected Outcome:</strong> A working repository with proper documentation and remote connection.</p>
                 </div>
               </div>
@@ -71,7 +71,7 @@ export default function Exercises() {
               <h3 className="text-xl font-semibold text-blue-800 mb-3">Exercise 2: Basic Branching</h3>
               <div className="text-blue-700 space-y-3">
                 <p><strong>Objective:</strong> Learn to create and work with branches.</p>
-                <div className="bg-white p-4 rounded">
+                <div className="bg-white p-4 rounded-sm">
                   <h4 className="font-semibold mb-2">Tasks:</h4>
                   <ol className="list-decimal list-inside space-y-1 text-sm">
                     <li>Create a feature branch from main</li>
@@ -82,7 +82,7 @@ export default function Exercises() {
                     <li>Delete the feature branch</li>
                   </ol>
                 </div>
-                <div className="bg-yellow-50 p-3 rounded">
+                <div className="bg-yellow-50 p-3 rounded-sm">
                   <p className="text-sm"><strong>Expected Outcome:</strong> Understanding of branch creation, switching, and merging.</p>
                 </div>
               </div>
@@ -91,7 +91,7 @@ export default function Exercises() {
               <h3 className="text-xl font-semibold text-purple-800 mb-3">Exercise 3: File Management</h3>
               <div className="text-purple-700 space-y-3">
                 <p><strong>Objective:</strong> Practice adding, modifying, and removing files.</p>
-                <div className="bg-white p-4 rounded">
+                <div className="bg-white p-4 rounded-sm">
                   <h4 className="font-semibold mb-2">Tasks:</h4>
                   <ol className="list-decimal list-inside space-y-1 text-sm">
                     <li>Create multiple files with different content</li>
@@ -102,7 +102,7 @@ export default function Exercises() {
                     <li>View commit history and file changes</li>
                   </ol>
                 </div>
-                <div className="bg-yellow-50 p-3 rounded">
+                <div className="bg-yellow-50 p-3 rounded-sm">
                   <p className="text-sm"><strong>Expected Outcome:</strong> Comfort with file lifecycle management in Git.</p>
                 </div>
               </div>
@@ -115,7 +115,7 @@ export default function Exercises() {
               <h3 className="text-xl font-semibold text-orange-800 mb-3">Exercise 4: Merge Conflicts</h3>
               <div className="text-orange-700 space-y-3">
                 <p><strong>Objective:</strong> Learn to resolve merge conflicts.</p>
-                <div className="bg-white p-4 rounded">
+                <div className="bg-white p-4 rounded-sm">
                   <h4 className="font-semibold mb-2">Tasks:</h4>
                   <ol className="list-decimal list-inside space-y-1 text-sm">
                     <li>Create two branches from main</li>
@@ -127,7 +127,7 @@ export default function Exercises() {
                     <li>Complete the merge</li>
                   </ol>
                 </div>
-                <div className="bg-yellow-50 p-3 rounded">
+                <div className="bg-yellow-50 p-3 rounded-sm">
                   <p className="text-sm"><strong>Expected Outcome:</strong> Ability to identify and resolve merge conflicts.</p>
                 </div>
               </div>
@@ -136,7 +136,7 @@ export default function Exercises() {
               <h3 className="text-xl font-semibold text-pink-800 mb-3">Exercise 5: Rebase vs Merge</h3>
               <div className="text-pink-700 space-y-3">
                 <p><strong>Objective:</strong> Understand the difference between rebase and merge.</p>
-                <div className="bg-white p-4 rounded">
+                <div className="bg-white p-4 rounded-sm">
                   <h4 className="font-semibold mb-2">Tasks:</h4>
                   <ol className="list-decimal list-inside space-y-1 text-sm">
                     <li>Create a feature branch with multiple commits</li>
@@ -147,7 +147,7 @@ export default function Exercises() {
                     <li>Compare the resulting commit histories</li>
                   </ol>
                 </div>
-                <div className="bg-yellow-50 p-3 rounded">
+                <div className="bg-yellow-50 p-3 rounded-sm">
                   <p className="text-sm"><strong>Expected Outcome:</strong> Understanding of when to use rebase vs merge.</p>
                 </div>
               </div>
@@ -156,7 +156,7 @@ export default function Exercises() {
               <h3 className="text-xl font-semibold text-indigo-800 mb-3">Exercise 6: Stashing and Cherry-picking</h3>
               <div className="text-indigo-700 space-y-3">
                 <p><strong>Objective:</strong> Learn advanced Git techniques.</p>
-                <div className="bg-white p-4 rounded">
+                <div className="bg-white p-4 rounded-sm">
                   <h4 className="font-semibold mb-2">Tasks:</h4>
                   <ol className="list-decimal list-inside space-y-1 text-sm">
                     <li>Make changes to working directory</li>
@@ -167,7 +167,7 @@ export default function Exercises() {
                     <li>Use interactive rebase to clean up history</li>
                   </ol>
                 </div>
-                <div className="bg-yellow-50 p-3 rounded">
+                <div className="bg-yellow-50 p-3 rounded-sm">
                   <p className="text-sm"><strong>Expected Outcome:</strong> Mastery of advanced Git operations.</p>
                 </div>
               </div>
@@ -180,7 +180,7 @@ export default function Exercises() {
               <h3 className="text-xl font-semibold text-red-800 mb-3">Exercise 7: Git Workflow Simulation</h3>
               <div className="text-red-700 space-y-3">
                 <p><strong>Objective:</strong> Practice a complete Git workflow.</p>
-                <div className="bg-white p-4 rounded">
+                <div className="bg-white p-4 rounded-sm">
                   <h4 className="font-semibold mb-2">Tasks:</h4>
                   <ol className="list-decimal list-inside space-y-1 text-sm">
                     <li>Set up a repository with main and develop branches</li>
@@ -192,7 +192,7 @@ export default function Exercises() {
                     <li>Merge release into main and tag release</li>
                   </ol>
                 </div>
-                <div className="bg-yellow-50 p-3 rounded">
+                <div className="bg-yellow-50 p-3 rounded-sm">
                   <p className="text-sm"><strong>Expected Outcome:</strong> Understanding of complete development workflow.</p>
                 </div>
               </div>
@@ -201,7 +201,7 @@ export default function Exercises() {
               <h3 className="text-xl font-semibold text-teal-800 mb-3">Exercise 8: Troubleshooting Challenge</h3>
               <div className="text-teal-700 space-y-3">
                 <p><strong>Objective:</strong> Practice debugging and recovery.</p>
-                <div className="bg-white p-4 rounded">
+                <div className="bg-white p-4 rounded-sm">
                   <h4 className="font-semibold mb-2">Tasks:</h4>
                   <ol className="list-decimal list-inside space-y-1 text-sm">
                     <li>Intentionally create a "broken" repository state</li>
@@ -212,7 +212,7 @@ export default function Exercises() {
                     <li>Document recovery process</li>
                   </ol>
                 </div>
-                <div className="bg-yellow-50 p-3 rounded">
+                <div className="bg-yellow-50 p-3 rounded-sm">
                   <p className="text-sm"><strong>Expected Outcome:</strong> Confidence in troubleshooting Git issues.</p>
                 </div>
               </div>
@@ -221,7 +221,7 @@ export default function Exercises() {
               <h3 className="text-xl font-semibold text-cyan-800 mb-3">Exercise 9: GitHub Integration</h3>
               <div className="text-cyan-700 space-y-3">
                 <p><strong>Objective:</strong> Practice GitHub-specific features.</p>
-                <div className="bg-white p-4 rounded">
+                <div className="bg-white p-4 rounded-sm">
                   <h4 className="font-semibold mb-2">Tasks:</h4>
                   <ol className="list-decimal list-inside space-y-1 text-sm">
                     <li>Create GitHub repository with proper settings</li>
@@ -232,7 +232,7 @@ export default function Exercises() {
                     <li>Set up GitHub Actions workflow</li>
                   </ol>
                 </div>
-                <div className="bg-yellow-50 p-3 rounded">
+                <div className="bg-yellow-50 p-3 rounded-sm">
                   <p className="text-sm"><strong>Expected Outcome:</strong> Proficiency with GitHub platform features.</p>
                 </div>
               </div>
@@ -245,7 +245,7 @@ export default function Exercises() {
               <h3 className="text-xl font-semibold text-lime-800 mb-3">Exercise 10: Multi-User Collaboration</h3>
               <div className="text-lime-700 space-y-3">
                 <p><strong>Objective:</strong> Practice team collaboration scenarios.</p>
-                <div className="bg-white p-4 rounded">
+                <div className="bg-white p-4 rounded-sm">
                   <h4 className="font-semibold mb-2">Tasks:</h4>
                   <ol className="list-decimal list-inside space-y-1 text-sm">
                     <li>Set up shared repository with multiple contributors</li>
@@ -256,7 +256,7 @@ export default function Exercises() {
                     <li>Maintain clean project history</li>
                   </ol>
                 </div>
-                <div className="bg-yellow-50 p-3 rounded">
+                <div className="bg-yellow-50 p-3 rounded-sm">
                   <p className="text-sm"><strong>Expected Outcome:</strong> Experience with real team collaboration.</p>
                 </div>
               </div>
@@ -265,7 +265,7 @@ export default function Exercises() {
               <h3 className="text-xl font-semibold text-amber-800 mb-3">Exercise 11: Open Source Contribution</h3>
               <div className="text-amber-700 space-y-3">
                 <p><strong>Objective:</strong> Practice contributing to open source projects.</p>
-                <div className="bg-white p-4 rounded">
+                <div className="bg-white p-4 rounded-sm">
                   <h4 className="font-semibold mb-2">Tasks:</h4>
                   <ol className="list-decimal list-inside space-y-1 text-sm">
                     <li>Fork a public repository</li>
@@ -277,7 +277,7 @@ export default function Exercises() {
                     <li>Respond to review feedback</li>
                   </ol>
                 </div>
-                <div className="bg-yellow-50 p-3 rounded">
+                <div className="bg-yellow-50 p-3 rounded-sm">
                   <p className="text-sm"><strong>Expected Outcome:</strong> Understanding of open source contribution workflow.</p>
                 </div>
               </div>
@@ -290,7 +290,7 @@ export default function Exercises() {
               <h3 className="text-xl font-semibold text-gray-800 mb-3">Scenario 1: Web Application Development</h3>
               <div className="text-gray-700 space-y-3">
                 <p><strong>Objective:</strong> Simulate real web application development workflow.</p>
-                <div className="bg-white p-4 rounded">
+                <div className="bg-white p-4 rounded-sm">
                   <h4 className="font-semibold mb-2">Project Setup:</h4>
                   <ul className="list-disc list-inside space-y-1 text-sm">
                     <li>Create a simple web application (HTML, CSS, JavaScript)</li>
@@ -307,7 +307,7 @@ export default function Exercises() {
               <h3 className="text-xl font-semibold text-blue-800 mb-3">Scenario 2: Library Development</h3>
               <div className="text-blue-700 space-y-3">
                 <p><strong>Objective:</strong> Practice library/package development workflow.</p>
-                <div className="bg-white p-4 rounded">
+                <div className="bg-white p-4 rounded-sm">
                   <h4 className="font-semibold mb-2">Project Setup:</h4>
                   <ul className="list-disc list-inside space-y-1 text-sm">
                     <li>Create a reusable library or package</li>
@@ -322,7 +322,7 @@ export default function Exercises() {
             </div>
           </div>
 
-          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded">
+          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded-sm">
             <div className="flex">
               <CheckCircle className="w-6 h-6 text-green-600 mr-3 mt-1" />
               <div>
@@ -339,7 +339,7 @@ export default function Exercises() {
             </div>
           </div>
 
-          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded mt-6">
+          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded-sm mt-6">
             <div className="flex">
               <AlertTriangle className="w-6 h-6 text-yellow-600 mr-3 mt-1" />
               <div>

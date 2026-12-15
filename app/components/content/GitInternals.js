@@ -13,13 +13,13 @@ export default function GitInternals() {
             Understanding Git's internal structure helps you work more effectively with the tool and troubleshoot complex issues. Git stores everything as objects in a content-addressable database.
           </p>
 
-          <div className="bg-gradient-to-r from-purple-50 to-blue-50 p-6 rounded-lg mb-8">
+          <div className="bg-linear-to-r from-purple-50 to-blue-50 p-6 rounded-lg mb-8">
             <h2 className="text-2xl font-bold text-gray-800 mb-4">Git Object Types</h2>
             <p className="text-gray-700 mb-4">
               Git has four main object types: blobs, trees, commits, and tags. Each object is identified by a SHA-1 hash and stored in the <code>.git/objects</code> directory.
             </p>
             <div className="grid md:grid-cols-2 gap-4">
-              <div className="bg-white p-4 rounded">
+              <div className="bg-white p-4 rounded-sm">
                 <FileText className="w-6 h-6 text-blue-500 mb-2" />
                 <h4 className="font-semibold text-gray-800">Blob Objects</h4>
                 <ul className="text-gray-600 text-sm space-y-1">
@@ -29,7 +29,7 @@ export default function GitInternals() {
                   <li>• Compressed with zlib</li>
                 </ul>
               </div>
-              <div className="bg-white p-4 rounded">
+              <div className="bg-white p-4 rounded-sm">
                 <GitCommit className="w-6 h-6 text-green-500 mb-2" />
                 <h4 className="font-semibold text-gray-800">Tree Objects</h4>
                 <ul className="text-gray-600 text-sm space-y-1">
@@ -128,7 +128,7 @@ export default function GitInternals() {
             </div>
           </div>
 
-          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded">
+          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded-sm">
             <div className="flex">
               <CheckCircle className="w-6 h-6 text-green-600 mr-3 mt-1" />
               <div>
@@ -144,7 +144,7 @@ export default function GitInternals() {
             </div>
           </div>
 
-          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded mt-6">
+          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded-sm mt-6">
             <div className="flex">
               <AlertTriangle className="w-6 h-6 text-yellow-600 mr-3 mt-1" />
               <div>

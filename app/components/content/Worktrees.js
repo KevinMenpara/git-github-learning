@@ -13,13 +13,13 @@ export default function Worktrees() {
             Git worktrees allow you to check out multiple branches simultaneously in separate directories. This is useful for working on multiple features, comparing branches, or running different versions of your code.
           </p>
 
-          <div className="bg-gradient-to-r from-indigo-50 to-blue-50 p-6 rounded-lg mb-8">
+          <div className="bg-linear-to-r from-indigo-50 to-blue-50 p-6 rounded-lg mb-8">
             <h2 className="text-2xl font-bold text-gray-800 mb-4">What are Worktrees?</h2>
             <p className="text-gray-700 mb-4">
               A worktree is a separate working directory that shares the same Git repository. Unlike branches, which are checked out in the same directory, worktrees allow you to have multiple working directories for different branches.
             </p>
             <div className="grid md:grid-cols-2 gap-4">
-              <div className="bg-white p-4 rounded">
+              <div className="bg-white p-4 rounded-sm">
                 <Plus className="w-6 h-6 text-green-500 mb-2" />
                 <h4 className="font-semibold text-gray-800">Benefits</h4>
                 <ul className="text-gray-600 text-sm space-y-1">
@@ -29,7 +29,7 @@ export default function Worktrees() {
                   <li>• Avoid stashing and switching branches</li>
                 </ul>
               </div>
-              <div className="bg-white p-4 rounded">
+              <div className="bg-white p-4 rounded-sm">
                 <AlertTriangle className="w-6 h-6 text-yellow-500 mb-2" />
                 <h4 className="font-semibold text-gray-800">Limitations</h4>
                 <ul className="text-gray-600 text-sm space-y-1">
@@ -130,7 +130,7 @@ export default function Worktrees() {
             </div>
           </div>
 
-          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded">
+          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded-sm">
             <div className="flex">
               <CheckCircle className="w-6 h-6 text-green-600 mr-3 mt-1" />
               <div>
@@ -146,7 +146,7 @@ export default function Worktrees() {
             </div>
           </div>
 
-          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded mt-6">
+          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded-sm mt-6">
             <div className="flex">
               <AlertTriangle className="w-6 h-6 text-yellow-600 mr-3 mt-1" />
               <div>

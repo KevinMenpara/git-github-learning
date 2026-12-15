@@ -13,10 +13,10 @@ export default function RecoveryTechniques() {
             Git offers powerful tools for recovering lost work, undoing mistakes, and restoring previous states. This guide covers common, rare, and advanced recovery scenarios.
           </p>
 
-          <div className="bg-gradient-to-r from-pink-50 to-blue-50 p-6 rounded-lg mb-8">
+          <div className="bg-linear-to-r from-pink-50 to-blue-50 p-6 rounded-lg mb-8">
             <h2 className="text-2xl font-bold text-gray-800 mb-4">Common Recovery Scenarios</h2>
             <div className="grid md:grid-cols-2 gap-4">
-              <div className="bg-white p-4 rounded">
+              <div className="bg-white p-4 rounded-sm">
                 <GitCommit className="w-6 h-6 text-blue-500 mb-2" />
                 <h4 className="font-semibold text-gray-800">Recovering Lost Commits</h4>
                 <ul className="text-gray-600 text-sm space-y-1">
@@ -25,7 +25,7 @@ export default function RecoveryTechniques() {
                   <li>• <code>git branch recovered &lt;commit&gt;</code> to create new branch</li>
                 </ul>
               </div>
-              <div className="bg-white p-4 rounded">
+              <div className="bg-white p-4 rounded-sm">
                 <GitBranch className="w-6 h-6 text-green-500 mb-2" />
                 <h4 className="font-semibold text-gray-800">Restoring Deleted Branches</h4>
                 <ul className="text-gray-600 text-sm space-y-1">
@@ -69,7 +69,7 @@ export default function RecoveryTechniques() {
             </div>
           </div>
 
-          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded">
+          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded-sm">
             <div className="flex">
               <CheckCircle className="w-6 h-6 text-green-600 mr-3 mt-1" />
               <div>
@@ -84,7 +84,7 @@ export default function RecoveryTechniques() {
             </div>
           </div>
 
-          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded mt-6">
+          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded-sm mt-6">
             <div className="flex">
               <AlertTriangle className="w-6 h-6 text-yellow-600 mr-3 mt-1" />
               <div>

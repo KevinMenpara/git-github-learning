@@ -13,13 +13,13 @@ export default function ConflictResolution() {
             Merge conflicts are a natural part of collaborative development. Understanding how to resolve them efficiently is a key Git skill. This guide covers common, rare, and advanced conflict scenarios.
           </p>
 
-          <div className="bg-gradient-to-r from-red-50 to-yellow-50 p-6 rounded-lg mb-8">
+          <div className="bg-linear-to-r from-red-50 to-yellow-50 p-6 rounded-lg mb-8">
             <h2 className="text-2xl font-bold text-gray-800 mb-4">What is a Merge Conflict?</h2>
             <p className="text-gray-700 mb-4">
               A merge conflict occurs when Git cannot automatically reconcile differences between two commits. This usually happens when two branches modify the same line in a file, or when one branch deletes a file that another branch modifies.
             </p>
             <div className="grid md:grid-cols-2 gap-4">
-              <div className="bg-white p-4 rounded">
+              <div className="bg-white p-4 rounded-sm">
                 <GitMerge className="w-6 h-6 text-blue-500 mb-2" />
                 <h4 className="font-semibold text-gray-800">Common Causes</h4>
                 <ul className="text-gray-600 text-sm space-y-1">
@@ -29,7 +29,7 @@ export default function ConflictResolution() {
                   <li>• Binary file changes</li>
                 </ul>
               </div>
-              <div className="bg-white p-4 rounded">
+              <div className="bg-white p-4 rounded-sm">
                 <GitBranch className="w-6 h-6 text-green-500 mb-2" />
                 <h4 className="font-semibold text-gray-800">Rare Scenarios</h4>
                 <ul className="text-gray-600 text-sm space-y-1">
@@ -71,10 +71,10 @@ export default function ConflictResolution() {
             <div className="bg-purple-50 p-6 rounded-lg">
               <h3 className="text-xl font-semibold text-purple-800 mb-3">Binary File Conflicts</h3>
               <p className="text-purple-700 mb-4">Git cannot automatically merge binary files. You must choose which version to keep or use a custom merge driver.</p>
-              <div className="bg-white p-4 rounded border-l-4 border-purple-500">
+              <div className="bg-white p-4 rounded-sm border-l-4 border-purple-500">
                 <div className="space-y-2">
-                  <div><p className="text-sm font-semibold text-gray-800">Keep our version:</p><code className="text-xs bg-gray-100 p-2 rounded block">git checkout --ours filename.bin</code></div>
-                  <div><p className="text-sm font-semibold text-gray-800">Keep their version:</p><code className="text-xs bg-gray-100 p-2 rounded block">git checkout --theirs filename.bin</code></div>
+                  <div><p className="text-sm font-semibold text-gray-800">Keep our version:</p><code className="text-xs bg-gray-100 p-2 rounded-sm block">git checkout --ours filename.bin</code></div>
+                  <div><p className="text-sm font-semibold text-gray-800">Keep their version:</p><code className="text-xs bg-gray-100 p-2 rounded-sm block">git checkout --theirs filename.bin</code></div>
                 </div>
               </div>
             </div>
@@ -111,17 +111,17 @@ export default function ConflictResolution() {
             </div>
             <div className="bg-yellow-50 p-6 rounded-lg">
               <h3 className="text-xl font-semibold text-yellow-800 mb-3">Configuring Merge Tools</h3>
-              <div className="bg-white p-4 rounded border-l-4 border-yellow-500">
+              <div className="bg-white p-4 rounded-sm border-l-4 border-yellow-500">
                 <div className="space-y-2">
-                  <div><p className="text-sm font-semibold text-gray-800">Set default merge tool:</p><code className="text-xs bg-gray-100 p-2 rounded block">git config --global merge.tool meld</code></div>
-                  <div><p className="text-sm font-semibold text-gray-800">Launch merge tool:</p><code className="text-xs bg-gray-100 p-2 rounded block">git mergetool</code></div>
-                  <div><p className="text-sm font-semibold text-gray-800">List available tools:</p><code className="text-xs bg-gray-100 p-2 rounded block">git mergetool --tool-help</code></div>
+                  <div><p className="text-sm font-semibold text-gray-800">Set default merge tool:</p><code className="text-xs bg-gray-100 p-2 rounded-sm block">git config --global merge.tool meld</code></div>
+                  <div><p className="text-sm font-semibold text-gray-800">Launch merge tool:</p><code className="text-xs bg-gray-100 p-2 rounded-sm block">git mergetool</code></div>
+                  <div><p className="text-sm font-semibold text-gray-800">List available tools:</p><code className="text-xs bg-gray-100 p-2 rounded-sm block">git mergetool --tool-help</code></div>
                 </div>
               </div>
             </div>
           </div>
 
-          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded">
+          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded-sm">
             <div className="flex">
               <CheckCircle className="w-6 h-6 text-green-600 mr-3 mt-1" />
               <div>

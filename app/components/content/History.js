@@ -15,24 +15,24 @@ export default function GitHistory() {
             analyze commit history helps you track changes, understand decisions, and debug issues.
           </p>
 
-          <div className="bg-gradient-to-r from-purple-50 to-blue-50 p-6 rounded-lg mb-8">
+          <div className="bg-linear-to-r from-purple-50 to-blue-50 p-6 rounded-lg mb-8">
             <h2 className="text-2xl font-bold text-gray-800 mb-4">Understanding Git History</h2>
             <p className="text-gray-700 mb-4">
               Git history is a directed acyclic graph (DAG) of commits. Each commit points to its parent(s), 
               creating a complete timeline of your project's development.
             </p>
             <div className="grid md:grid-cols-3 gap-4">
-              <div className="bg-white p-4 rounded text-center">
+              <div className="bg-white p-4 rounded-sm text-center">
                 <GitBranch className="w-6 h-6 text-blue-500 mx-auto mb-2" />
                 <h4 className="font-semibold text-gray-800">Linear History</h4>
                 <p className="text-gray-600 text-sm">Simple chain of commits</p>
               </div>
-              <div className="bg-white p-4 rounded text-center">
+              <div className="bg-white p-4 rounded-sm text-center">
                 <GitBranch className="w-6 h-6 text-green-500 mx-auto mb-2" />
                 <h4 className="font-semibold text-gray-800">Branching History</h4>
                 <p className="text-gray-600 text-sm">Multiple development lines</p>
               </div>
-              <div className="bg-white p-4 rounded text-center">
+              <div className="bg-white p-4 rounded-sm text-center">
                 <GitBranch className="w-6 h-6 text-purple-500 mx-auto mb-2" />
                 <h4 className="font-semibold text-gray-800">Merged History</h4>
                 <p className="text-gray-600 text-sm">Combined development lines</p>
@@ -45,27 +45,27 @@ export default function GitHistory() {
           <div className="space-y-6 mb-8">
             <div className="bg-green-50 p-6 rounded-lg">
               <h3 className="text-xl font-semibold text-green-800 mb-3">git log - The Foundation</h3>
-              <div className="bg-white p-4 rounded border-l-4 border-green-500">
+              <div className="bg-white p-4 rounded-sm border-l-4 border-green-500">
                 <div className="space-y-2">
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Basic log:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">One-line format:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log --oneline</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log --oneline</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Show last N commits:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log -n 5</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log -n 5</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Show with stats:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log --stat</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log --stat</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Show with patches:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log -p</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log -p</code>
                   </div>
                 </div>
               </div>
@@ -73,23 +73,23 @@ export default function GitHistory() {
 
             <div className="bg-blue-50 p-6 rounded-lg">
               <h3 className="text-xl font-semibold text-blue-800 mb-3">Graphical History</h3>
-              <div className="bg-white p-4 rounded border-l-4 border-blue-500">
+              <div className="bg-white p-4 rounded-sm border-l-4 border-blue-500">
                 <div className="space-y-2">
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Basic graph:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log --graph</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log --graph</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Graph with oneline:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log --graph --oneline</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log --graph --oneline</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Graph with all branches:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log --graph --oneline --all</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log --graph --oneline --all</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Pretty format:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">
                       {"git log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset'"}
                     </code>
                   </div>
@@ -99,23 +99,23 @@ export default function GitHistory() {
 
             <div className="bg-purple-50 p-6 rounded-lg">
               <h3 className="text-xl font-semibold text-purple-800 mb-3">Detailed Commit Information</h3>
-              <div className="bg-white p-4 rounded border-l-4 border-purple-500">
+              <div className="bg-white p-4 rounded-sm border-l-4 border-purple-500">
                 <div className="space-y-2">
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Show specific commit:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git show commit-hash</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git show commit-hash</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Show commit with stats:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git show --stat commit-hash</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git show --stat commit-hash</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Show commit name only:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git show --name-only commit-hash</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git show --name-only commit-hash</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Show commit summary:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git show --summary commit-hash</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git show --summary commit-hash</code>
                   </div>
                 </div>
               </div>
@@ -127,23 +127,23 @@ export default function GitHistory() {
           <div className="space-y-6 mb-8">
             <div className="bg-yellow-50 p-6 rounded-lg">
               <h3 className="text-xl font-semibold text-yellow-800 mb-3">Filtering by Author</h3>
-              <div className="bg-white p-4 rounded border-l-4 border-yellow-500">
+              <div className="bg-white p-4 rounded-sm border-l-4 border-yellow-500">
                 <div className="space-y-2">
                   <div>
                     <p className="text-sm font-semibold text-gray-800">By exact name:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log --author="John Doe"</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log --author="John Doe"</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">By email:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log --author="john@example.com"</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log --author="john@example.com"</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">By pattern:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log --author="John"</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log --author="John"</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Multiple authors:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log --author="John\|Jane"</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log --author="John\|Jane"</code>
                   </div>
                 </div>
               </div>
@@ -151,27 +151,27 @@ export default function GitHistory() {
 
             <div className="bg-indigo-50 p-6 rounded-lg">
               <h3 className="text-xl font-semibold text-indigo-800 mb-3">Filtering by Date</h3>
-              <div className="bg-white p-4 rounded border-l-4 border-indigo-500">
+              <div className="bg-white p-4 rounded-sm border-l-4 border-indigo-500">
                 <div className="space-y-2">
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Since specific date:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log --since="2023-01-01"</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log --since="2023-01-01"</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Until specific date:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log --until="2023-12-31"</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log --until="2023-12-31"</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Date range:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log --since="2023-01-01" --until="2023-12-31"</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log --since="2023-01-01" --until="2023-12-31"</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Relative dates:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log --since="2 weeks ago"</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log --since="2 weeks ago"</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">After specific commit:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log commit-hash..</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log commit-hash..</code>
                   </div>
                 </div>
               </div>
@@ -179,27 +179,27 @@ export default function GitHistory() {
 
             <div className="bg-green-50 p-6 rounded-lg">
               <h3 className="text-xl font-semibold text-green-800 mb-3">Filtering by Content</h3>
-              <div className="bg-white p-4 rounded border-l-4 border-green-500">
+              <div className="bg-white p-4 rounded-sm border-l-4 border-green-500">
                 <div className="space-y-2">
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Search commit messages:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log --grep="bug fix"</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log --grep="bug fix"</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Case insensitive search:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log -i --grep="bug fix"</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log -i --grep="bug fix"</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Search in commit body:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log --grep="bug fix" --all-match</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log --grep="bug fix" --all-match</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Search in changes:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log -S "function_name"</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log -S "function_name"</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Search with regex:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log --grep="^feat:"</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log --grep="^feat:"</code>
                   </div>
                 </div>
               </div>
@@ -207,23 +207,23 @@ export default function GitHistory() {
 
             <div className="bg-red-50 p-6 rounded-lg">
               <h3 className="text-xl font-semibold text-red-800 mb-3">Filtering by Files</h3>
-              <div className="bg-white p-4 rounded border-l-4 border-red-500">
+              <div className="bg-white p-4 rounded-sm border-l-4 border-red-500">
                 <div className="space-y-2">
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Specific file:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log -- filename.txt</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log -- filename.txt</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Multiple files:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log -- file1.txt file2.txt</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log -- file1.txt file2.txt</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">File pattern:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log -- "*.js"</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log -- "*.js"</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Directory:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log -- src/</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log -- src/</code>
                   </div>
                 </div>
               </div>
@@ -235,23 +235,23 @@ export default function GitHistory() {
           <div className="space-y-6 mb-8">
             <div className="bg-blue-50 p-6 rounded-lg">
               <h3 className="text-xl font-semibold text-blue-800 mb-3">Pretty Formats</h3>
-              <div className="bg-white p-4 rounded border-l-4 border-blue-500">
+              <div className="bg-white p-4 rounded-sm border-l-4 border-blue-500">
                 <div className="space-y-2">
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Short format:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log --pretty=short</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log --pretty=short</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Full format:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log --pretty=full</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log --pretty=full</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Custom format:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log --pretty=format:"%h - %an, %ar : %s"</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log --pretty=format:"%h - %an, %ar : %s"</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">JSON format:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">
                       git log --pretty=format:'{"hash"}:{"%H"},{"author"}:{"%an"},{"date"}:{"%ad"},{"message"}:{"%s"}'
                     </code>
                   </div>
@@ -261,23 +261,23 @@ export default function GitHistory() {
 
             <div className="bg-purple-50 p-6 rounded-lg">
               <h3 className="text-xl font-semibold text-purple-800 mb-3">History Analysis</h3>
-              <div className="bg-white p-4 rounded border-l-4 border-purple-500">
+              <div className="bg-white p-4 rounded-sm border-l-4 border-purple-500">
                 <div className="space-y-2">
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Show file history:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log --follow filename.txt</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log --follow filename.txt</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Show blame:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git blame filename.txt</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git blame filename.txt</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Show reflog:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git reflog</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git reflog</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Show branch history:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log --graph --oneline branch-name</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log --graph --oneline branch-name</code>
                   </div>
                 </div>
               </div>
@@ -285,23 +285,23 @@ export default function GitHistory() {
 
             <div className="bg-green-50 p-6 rounded-lg">
               <h3 className="text-xl font-semibold text-green-800 mb-3">History Comparison</h3>
-              <div className="bg-white p-4 rounded border-l-4 border-green-500">
+              <div className="bg-white p-4 rounded-sm border-l-4 border-green-500">
                 <div className="space-y-2">
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Compare two commits:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log commit1..commit2</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log commit1..commit2</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Show differences:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git diff commit1 commit2</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git diff commit1 commit2</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Show merge commits:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log --merges</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log --merges</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Show non-merge commits:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">git log --no-merges</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">git log --no-merges</code>
                   </div>
                 </div>
               </div>
@@ -313,22 +313,22 @@ export default function GitHistory() {
           <div className="bg-gray-50 p-6 rounded-lg mb-8">
             <h3 className="text-xl font-semibold text-gray-800 mb-4">Common Aliases for History</h3>
             <div className="space-y-4">
-              <div className="bg-white p-4 rounded">
+              <div className="bg-white p-4 rounded-sm">
                 <h4 className="font-semibold text-gray-800 mb-2">Basic Aliases</h4>
                 <div className="space-y-1 text-sm">
-                  <code className="text-xs bg-gray-100 p-2 rounded block">
+                  <code className="text-xs bg-gray-100 p-2 rounded-sm block">
                     git config --global alias.lg "log --oneline --graph --all"
                   </code>
-                  <code className="text-xs bg-gray-100 p-2 rounded block">
+                  <code className="text-xs bg-gray-100 p-2 rounded-sm block">
                     git config --global alias.hist "log --pretty=format:'%C(yellow)%h%Creset %C(blue)%ad%Creset %C(green)%an%Creset %s' --date=short"
                   </code>
-                  <code className="text-xs bg-gray-100 p-2 rounded block">
+                  <code className="text-xs bg-gray-100 p-2 rounded-sm block">
                     git config --global alias.tree "log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)&lt;%an&gt;%Creset' --abbrev-commit"
                   </code>
                 <div className="space-y-1 text-sm">
-                  <code className="text-xs bg-gray-100 p-2 rounded block">git lg</code>
-                  <code className="text-xs bg-gray-100 p-2 rounded block">git hist</code>
-                  <code className="text-xs bg-gray-100 p-2 rounded block">git tree</code>
+                  <code className="text-xs bg-gray-100 p-2 rounded-sm block">git lg</code>
+                  <code className="text-xs bg-gray-100 p-2 rounded-sm block">git hist</code>
+                  <code className="text-xs bg-gray-100 p-2 rounded-sm block">git tree</code>
                 </div>
               </div>
             </div>
@@ -359,7 +359,7 @@ export default function GitHistory() {
             </div>
           </div>
 
-          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded">
+          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded-sm">
             <div className="flex">
               <Eye className="w-6 h-6 text-green-600 mr-3 mt-1" />
               <div>

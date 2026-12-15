@@ -13,7 +13,7 @@ export default function ResetVsRevert() {
             <strong>git reset</strong> and <strong>git revert</strong> are both used to undo changes, but they work very differently. Understanding when and how to use each is crucial for safe recovery and collaboration.
           </p>
 
-          <div className="bg-gradient-to-r from-orange-50 to-blue-50 p-6 rounded-lg mb-8">
+          <div className="bg-linear-to-r from-orange-50 to-blue-50 p-6 rounded-lg mb-8">
             <h2 className="text-2xl font-bold text-gray-800 mb-4">git reset</h2>
             <p className="text-orange-700 mb-4">
               Moves the current branch pointer to a specified commit. Can modify the working directory and staging area, depending on the mode.
@@ -25,7 +25,7 @@ export default function ResetVsRevert() {
             </ul>
           </div>
 
-          <div className="bg-gradient-to-r from-blue-50 to-green-50 p-6 rounded-lg mb-8">
+          <div className="bg-linear-to-r from-blue-50 to-green-50 p-6 rounded-lg mb-8">
             <h2 className="text-2xl font-bold text-gray-800 mb-4">git revert</h2>
             <p className="text-blue-700 mb-4">
               Creates a new commit that undoes the changes introduced by a previous commit. Safe for shared branches.
@@ -78,7 +78,7 @@ export default function ResetVsRevert() {
             </div>
           </div>
 
-          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded">
+          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded-sm">
             <div className="flex">
               <CheckCircle className="w-6 h-6 text-green-600 mr-3 mt-1" />
               <div>
@@ -94,7 +94,7 @@ export default function ResetVsRevert() {
             </div>
           </div>
 
-          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded mt-6">
+          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded-sm mt-6">
             <div className="flex">
               <AlertTriangle className="w-6 h-6 text-yellow-600 mr-3 mt-1" />
               <div>

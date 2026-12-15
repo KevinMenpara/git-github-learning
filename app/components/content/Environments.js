@@ -13,13 +13,13 @@ export default function Environments() {
             GitHub Environments allow you to configure deployment settings and protection rules for different deployment targets like staging, production, and testing environments.
           </p>
 
-          <div className="bg-gradient-to-r from-blue-50 to-green-50 p-6 rounded-lg mb-8">
+          <div className="bg-linear-to-r from-blue-50 to-green-50 p-6 rounded-lg mb-8">
             <h2 className="text-2xl font-bold text-gray-800 mb-4">What are GitHub Environments?</h2>
             <p className="text-gray-700 mb-4">
               Environments are deployment targets that can have their own protection rules, secrets, and deployment settings. They help manage the deployment process and ensure proper controls for different stages of your application lifecycle.
             </p>
             <div className="grid md:grid-cols-2 gap-4">
-              <div className="bg-white p-4 rounded">
+              <div className="bg-white p-4 rounded-sm">
                 <Settings className="w-6 h-6 text-blue-500 mb-2" />
                 <h4 className="font-semibold text-gray-800">Environment Features</h4>
                 <ul className="text-gray-600 text-sm space-y-1">
@@ -30,7 +30,7 @@ export default function Environments() {
                   <li>• Deployment branches</li>
                 </ul>
               </div>
-              <div className="bg-white p-4 rounded">
+              <div className="bg-white p-4 rounded-sm">
                 <Globe className="w-6 h-6 text-green-500 mb-2" />
                 <h4 className="font-semibold text-gray-800">Common Environments</h4>
                 <ul className="text-gray-600 text-sm space-y-1">
@@ -221,7 +221,7 @@ export default function Environments() {
             </div>
           </div>
 
-          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded">
+          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded-sm">
             <div className="flex">
               <CheckCircle className="w-6 h-6 text-green-600 mr-3 mt-1" />
               <div>
@@ -238,7 +238,7 @@ export default function Environments() {
             </div>
           </div>
 
-          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded mt-6">
+          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded-sm mt-6">
             <div className="flex">
               <AlertTriangle className="w-6 h-6 text-yellow-600 mr-3 mt-1" />
               <div>

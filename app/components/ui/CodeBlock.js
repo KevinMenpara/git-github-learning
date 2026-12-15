@@ -26,7 +26,7 @@ export default function CodeBlock({ children, language = 'bash' }) {
           type="button"
           onClick={copy}
           aria-label={copied ? 'Copied' : 'Copy code'}
-          className="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs text-gray-300 hover:bg-gray-800 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-400"
+          className="inline-flex items-center gap-1.5 rounded-sm px-2 py-1 text-xs text-gray-300 hover:bg-gray-800 hover:text-white focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-blue-400"
         >
           {copied ? <Check size={14} aria-hidden="true" /> : <Copy size={14} aria-hidden="true" />}
           {copied ? 'Copied' : 'Copy'}

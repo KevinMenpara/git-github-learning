@@ -13,13 +13,13 @@ export default function GitHubPages() {
             GitHub Pages is a static site hosting service that takes files from a GitHub repository, runs them through a build process, and publishes a website. It's perfect for project documentation, personal portfolios, and static web applications.
           </p>
 
-          <div className="bg-gradient-to-r from-green-50 to-blue-50 p-6 rounded-lg mb-8">
+          <div className="bg-linear-to-r from-green-50 to-blue-50 p-6 rounded-lg mb-8">
             <h2 className="text-2xl font-bold text-gray-800 mb-4">What is GitHub Pages?</h2>
             <p className="text-gray-700 mb-4">
               GitHub Pages allows you to host static websites directly from your GitHub repository. It supports custom domains, HTTPS, and can be configured to build from various source formats.
             </p>
             <div className="grid md:grid-cols-2 gap-4">
-              <div className="bg-white p-4 rounded">
+              <div className="bg-white p-4 rounded-sm">
                 <FileText className="w-6 h-6 text-blue-500 mb-2" />
                 <h4 className="font-semibold text-gray-800">Supported Formats</h4>
                 <ul className="text-gray-600 text-sm space-y-1">
@@ -30,7 +30,7 @@ export default function GitHubPages() {
                   <li>• Any static content</li>
                 </ul>
               </div>
-              <div className="bg-white p-4 rounded">
+              <div className="bg-white p-4 rounded-sm">
                 <GitBranch className="w-6 h-6 text-green-500 mb-2" />
                 <h4 className="font-semibold text-gray-800">Use Cases</h4>
                 <ul className="text-gray-600 text-sm space-y-1">
@@ -59,7 +59,7 @@ export default function GitHubPages() {
             </div>
             <div className="bg-blue-50 p-6 rounded-lg">
               <h3 className="text-xl font-semibold text-blue-800 mb-3">Basic HTML Setup</h3>
-              <div className="bg-gray-900 text-blue-400 p-4 rounded text-sm overflow-x-auto">
+              <div className="bg-gray-900 text-blue-400 p-4 rounded-sm text-sm overflow-x-auto">
                 <pre>{`<!DOCTYPE html>
 <html>
 <head>
@@ -108,7 +108,7 @@ export default function GitHubPages() {
             </div>
             <div className="bg-green-50 p-6 rounded-lg">
               <h3 className="text-xl font-semibold text-green-800 mb-3">Jekyll Configuration</h3>
-              <div className="bg-gray-900 text-green-400 p-4 rounded text-sm overflow-x-auto">
+              <div className="bg-gray-900 text-green-400 p-4 rounded-sm text-sm overflow-x-auto">
                 <pre>{`# _config.yml
 title: My Site
 description: A description of my site
@@ -188,7 +188,7 @@ collections:
             </div>
           </div>
 
-          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded">
+          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded-sm">
             <div className="flex">
               <CheckCircle className="w-6 h-6 text-green-600 mr-3 mt-1" />
               <div>
@@ -205,7 +205,7 @@ collections:
             </div>
           </div>
 
-          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded mt-6">
+          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded-sm mt-6">
             <div className="flex">
               <AlertTriangle className="w-6 h-6 text-yellow-600 mr-3 mt-1" />
               <div>

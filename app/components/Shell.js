@@ -10,7 +10,7 @@ export default function Shell({ children }) {
   const close = () => setMobileMenuOpen(false);
 
   return (
-    <div className="flex min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100">
+    <div className="flex min-h-screen bg-linear-to-br from-blue-50 to-indigo-100">
       <div
         className={`${isMobileMenuOpen ? 'block' : 'hidden'} md:hidden fixed inset-0 bg-black bg-opacity-50 z-20`}
         onClick={close}
@@ -23,7 +23,7 @@ export default function Shell({ children }) {
       </div>
 
       <main className="flex-1 min-w-0 p-6 md:p-10">
-        <header className="md:hidden flex justify-between items-center mb-6 bg-white rounded-lg p-4 shadow-sm">
+        <header className="md:hidden flex justify-between items-center mb-6 bg-white rounded-lg p-4 shadow-xs">
           <span className="text-lg font-bold text-gray-800">Git & GitHub Path</span>
           <button
             type="button"

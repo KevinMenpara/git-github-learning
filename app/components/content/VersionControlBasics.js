@@ -43,7 +43,7 @@ export default function VersionControlBasics() {
                 The simplest form of version control, where you copy files into another directory (perhaps a time-stamped directory). 
                 This approach is very common because it is so simple, but it is also incredibly error prone.
               </p>
-              <div className="bg-red-50 p-4 rounded">
+              <div className="bg-red-50 p-4 rounded-sm">
                 <p className="text-red-700 text-sm">
                   <strong>Example:</strong> Creating folders like "project_v1", "project_v2", "project_final", "project_final_really"
                 </p>
@@ -56,7 +56,7 @@ export default function VersionControlBasics() {
                 Systems like CVS, Subversion, and Perforce have a single server that contains all the versioned files, 
                 and a number of clients that check out files from that central place.
               </p>
-              <div className="bg-yellow-50 p-4 rounded">
+              <div className="bg-yellow-50 p-4 rounded-sm">
                 <p className="text-yellow-700 text-sm">
                   <strong>Example:</strong> SVN, CVS, Perforce - Single source of truth, but single point of failure
                 </p>
@@ -69,7 +69,7 @@ export default function VersionControlBasics() {
                 In distributed version control systems like Git, Mercurial, Bazaar, or Darcs, clients don't just check out 
                 the latest snapshot of the files; rather, they fully mirror the repository.
               </p>
-              <div className="bg-green-50 p-4 rounded">
+              <div className="bg-green-50 p-4 rounded-sm">
                 <p className="text-green-700 text-sm">
                   <strong>Example:</strong> Git, Mercurial - Every clone is a full backup of the repository
                 </p>
@@ -154,7 +154,7 @@ export default function VersionControlBasics() {
             </div>
           </div>
 
-          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded">
+          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded-sm">
             <div className="flex">
               <AlertTriangle className="w-6 h-6 text-yellow-600 mr-3 mt-1" />
               <div>

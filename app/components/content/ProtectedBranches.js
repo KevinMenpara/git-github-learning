@@ -13,13 +13,13 @@ export default function ProtectedBranches() {
             Protected branches are a security feature that prevents direct pushes to important branches like main, ensuring that all changes go through pull requests and code reviews before being merged.
           </p>
 
-          <div className="bg-gradient-to-r from-red-50 to-blue-50 p-6 rounded-lg mb-8">
+          <div className="bg-linear-to-r from-red-50 to-blue-50 p-6 rounded-lg mb-8">
             <h2 className="text-2xl font-bold text-gray-800 mb-4">What are Protected Branches?</h2>
             <p className="text-gray-700 mb-4">
               Protected branches enforce rules and restrictions on how changes can be made to important branches. They help maintain code quality, ensure proper review processes, and prevent accidental changes to production code.
             </p>
             <div className="grid md:grid-cols-2 gap-4">
-              <div className="bg-white p-4 rounded">
+              <div className="bg-white p-4 rounded-sm">
                 <Lock className="w-6 h-6 text-red-500 mb-2" />
                 <h4 className="font-semibold text-gray-800">Protection Features</h4>
                 <ul className="text-gray-600 text-sm space-y-1">
@@ -30,7 +30,7 @@ export default function ProtectedBranches() {
                   <li>• Require signed commits</li>
                 </ul>
               </div>
-              <div className="bg-white p-4 rounded">
+              <div className="bg-white p-4 rounded-sm">
                 <GitBranch className="w-6 h-6 text-blue-500 mb-2" />
                 <h4 className="font-semibold text-gray-800">Common Protected Branches</h4>
                 <ul className="text-gray-600 text-sm space-y-1">
@@ -196,7 +196,7 @@ export default function ProtectedBranches() {
             </div>
           </div>
 
-          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded">
+          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded-sm">
             <div className="flex">
               <CheckCircle className="w-6 h-6 text-green-600 mr-3 mt-1" />
               <div>
@@ -213,7 +213,7 @@ export default function ProtectedBranches() {
             </div>
           </div>
 
-          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded mt-6">
+          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded-sm mt-6">
             <div className="flex">
               <AlertTriangle className="w-6 h-6 text-yellow-600 mr-3 mt-1" />
               <div>

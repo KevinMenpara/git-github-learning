@@ -43,19 +43,19 @@ export default function SSHKeys() {
               <p className="text-yellow-700 mb-4">
                 Generate a new SSH key pair using the ssh-keygen command.
               </p>
-              <div className="bg-white p-4 rounded border-l-4 border-yellow-500">
+              <div className="bg-white p-4 rounded-sm border-l-4 border-yellow-500">
                 <div className="space-y-2">
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Basic key generation:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">ssh-keygen -t ed25519 -C "your_email@example.com"</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">ssh-keygen -t ed25519 -C "your_email@example.com"</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">RSA key (if ed25519 not supported):</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">ssh-keygen -t rsa -b 4096 -C "your_email@example.com"</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">ssh-keygen -t rsa -b 4096 -C "your_email@example.com"</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">With custom filename:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">ssh-keygen -t ed25519 -f ~/.ssh/github_key -C "your_email@example.com"</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">ssh-keygen -t ed25519 -f ~/.ssh/github_key -C "your_email@example.com"</code>
                   </div>
                 </div>
               </div>
@@ -66,19 +66,19 @@ export default function SSHKeys() {
               <p className="text-blue-700 mb-4">
                 The SSH agent manages your SSH keys and handles authentication.
               </p>
-              <div className="bg-white p-4 rounded border-l-4 border-blue-500">
+              <div className="bg-white p-4 rounded-sm border-l-4 border-blue-500">
                 <div className="space-y-2">
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Start the SSH agent:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">eval "$(ssh-agent -s)"</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">eval "$(ssh-agent -s)"</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Add key to SSH agent:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">ssh-add ~/.ssh/id_ed25519</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">ssh-add ~/.ssh/id_ed25519</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">List loaded keys:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">ssh-add -l</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">ssh-add -l</code>
                   </div>
                 </div>
               </div>
@@ -89,19 +89,19 @@ export default function SSHKeys() {
               <p className="text-green-700 mb-4">
                 Copy your public key to add it to your Git hosting service.
               </p>
-              <div className="bg-white p-4 rounded border-l-4 border-green-500">
+              <div className="bg-white p-4 rounded-sm border-l-4 border-green-500">
                 <div className="space-y-2">
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Display public key:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">cat ~/.ssh/id_ed25519.pub</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">cat ~/.ssh/id_ed25519.pub</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Copy to clipboard (macOS):</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">{`pbcopy < ~/.ssh/id_ed25519.pub`}</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">{`pbcopy < ~/.ssh/id_ed25519.pub`}</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Copy to clipboard (Linux):</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">{`xclip -sel clip < ~/.ssh/id_ed25519.pub`}</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">{`xclip -sel clip < ~/.ssh/id_ed25519.pub`}</code>
                   </div>
                   </div>
                 </div>
@@ -180,23 +180,23 @@ export default function SSHKeys() {
             <p className="text-green-700 mb-4">
               Test your SSH connection to ensure everything is working correctly.
             </p>
-            <div className="bg-white p-4 rounded border-l-4 border-green-500">
+            <div className="bg-white p-4 rounded-sm border-l-4 border-green-500">
               <div className="space-y-2">
                 <div>
                   <p className="text-sm font-semibold text-gray-800">Test GitHub connection:</p>
-                  <code className="text-xs bg-gray-100 p-2 rounded block">ssh -T git@github.com</code>
+                  <code className="text-xs bg-gray-100 p-2 rounded-sm block">ssh -T git@github.com</code>
                 </div>
                 <div>
                   <p className="text-sm font-semibold text-gray-800">Test GitLab connection:</p>
-                  <code className="text-xs bg-gray-100 p-2 rounded block">ssh -T git@gitlab.com</code>
+                  <code className="text-xs bg-gray-100 p-2 rounded-sm block">ssh -T git@gitlab.com</code>
                 </div>
                 <div>
                   <p className="text-sm font-semibold text-gray-800">Test Bitbucket connection:</p>
-                  <code className="text-xs bg-gray-100 p-2 rounded block">ssh -T git@bitbucket.org</code>
+                  <code className="text-xs bg-gray-100 p-2 rounded-sm block">ssh -T git@bitbucket.org</code>
                 </div>
                 <div>
                   <p className="text-sm font-semibold text-gray-800">Verbose connection test:</p>
-                  <code className="text-xs bg-gray-100 p-2 rounded block">ssh -vT git@github.com</code>
+                  <code className="text-xs bg-gray-100 p-2 rounded-sm block">ssh -vT git@github.com</code>
                 </div>
               </div>
             </div>
@@ -210,12 +210,12 @@ export default function SSHKeys() {
               <p className="text-gray-700 mb-4">
                 Create an SSH config file to manage multiple keys and hosts more easily.
               </p>
-              <div className="bg-white p-4 rounded border-l-4 border-gray-500">
+              <div className="bg-white p-4 rounded-sm border-l-4 border-gray-500">
                 <p className="text-sm font-semibold text-gray-800 mb-2">Create/edit SSH config:</p>
-                <code className="text-xs bg-gray-100 p-2 rounded block">nano ~/.ssh/config</code>
+                <code className="text-xs bg-gray-100 p-2 rounded-sm block">nano ~/.ssh/config</code>
                 <div className="mt-3">
                   <p className="text-sm font-semibold text-gray-800 mb-2">Example configuration:</p>
-                  <pre className="text-xs bg-gray-100 p-3 rounded overflow-x-auto">
+                  <pre className="text-xs bg-gray-100 p-3 rounded-sm overflow-x-auto">
 {`# GitHub
 Host github.com
     HostName github.com
@@ -243,19 +243,19 @@ Host bitbucket.org
               <p className="text-blue-700 mb-4">
                 Use different SSH keys for different services or projects.
               </p>
-              <div className="bg-white p-4 rounded border-l-4 border-blue-500">
+              <div className="bg-white p-4 rounded-sm border-l-4 border-blue-500">
                 <div className="space-y-2">
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Generate key for specific service:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">ssh-keygen -t ed25519 -f ~/.ssh/github_key -C "github@example.com"</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">ssh-keygen -t ed25519 -f ~/.ssh/github_key -C "github@example.com"</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Add to SSH agent:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">ssh-add ~/.ssh/github_key</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">ssh-add ~/.ssh/github_key</code>
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-gray-800">Use specific key for repository:</p>
-                    <code className="text-xs bg-gray-100 p-2 rounded block">GIT_SSH_COMMAND="ssh -i ~/.ssh/github_key" git clone git@github.com:user/repo.git</code>
+                    <code className="text-xs bg-gray-100 p-2 rounded-sm block">GIT_SSH_COMMAND="ssh -i ~/.ssh/github_key" git clone git@github.com:user/repo.git</code>
                   </div>
                 </div>
               </div>
@@ -271,17 +271,17 @@ Host bitbucket.org
                 <div>
                   <h4 className="font-semibold text-red-700">Permission Denied</h4>
                   <p className="text-red-600 text-sm">Check that your public key is correctly added to the service</p>
-                  <code className="text-xs bg-white p-2 rounded block">ssh -T git@github.com</code>
+                  <code className="text-xs bg-white p-2 rounded-sm block">ssh -T git@github.com</code>
                 </div>
                 <div>
                   <h4 className="font-semibold text-red-700">Key Not Found</h4>
                   <p className="text-red-600 text-sm">Ensure the SSH agent is running and your key is loaded</p>
-                  <code className="text-xs bg-white p-2 rounded block">ssh-add -l</code>
+                  <code className="text-xs bg-white p-2 rounded-sm block">ssh-add -l</code>
                 </div>
                 <div>
                   <h4 className="font-semibold text-red-700">Wrong Key Used</h4>
                   <p className="text-red-600 text-sm">Check your SSH config file for correct key paths</p>
-                  <code className="text-xs bg-white p-2 rounded block">ssh -vT git@github.com</code>
+                  <code className="text-xs bg-white p-2 rounded-sm block">ssh -vT git@github.com</code>
                 </div>
               </div>
             </div>
@@ -291,25 +291,25 @@ Host bitbucket.org
               <div className="space-y-2">
                 <div>
                   <p className="text-sm font-semibold text-gray-800">Check SSH agent status:</p>
-                  <code className="text-xs bg-white p-2 rounded block">ssh-add -l</code>
+                  <code className="text-xs bg-white p-2 rounded-sm block">ssh-add -l</code>
                 </div>
                 <div>
                   <p className="text-sm font-semibold text-gray-800">Test connection with verbose output:</p>
-                  <code className="text-xs bg-white p-2 rounded block">ssh -vT git@github.com</code>
+                  <code className="text-xs bg-white p-2 rounded-sm block">ssh -vT git@github.com</code>
                 </div>
                 <div>
                   <p className="text-sm font-semibold text-gray-800">Check SSH config:</p>
-                  <code className="text-xs bg-white p-2 rounded block">ssh -T -F ~/.ssh/config git@github.com</code>
+                  <code className="text-xs bg-white p-2 rounded-sm block">ssh -T -F ~/.ssh/config git@github.com</code>
                 </div>
                 <div>
                   <p className="text-sm font-semibold text-gray-800">List all SSH keys:</p>
-                  <code className="text-xs bg-white p-2 rounded block">ls -la ~/.ssh/</code>
+                  <code className="text-xs bg-white p-2 rounded-sm block">ls -la ~/.ssh/</code>
                 </div>
               </div>
             </div>
           </div>
 
-          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded">
+          <div className="bg-green-50 border-l-4 border-green-400 p-6 rounded-sm">
             <div className="flex">
               <CheckCircle className="w-6 h-6 text-green-600 mr-3 mt-1" />
               <div>
@@ -326,7 +326,7 @@ Host bitbucket.org
             </div>
           </div>
 
-          <div className="bg-blue-50 border-l-4 border-blue-400 p-6 rounded mt-6">
+          <div className="bg-blue-50 border-l-4 border-blue-400 p-6 rounded-sm mt-6">
             <div className="flex">
               <AlertTriangle className="w-6 h-6 text-blue-600 mr-3 mt-1" />
               <div>
